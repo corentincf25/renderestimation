@@ -1,0 +1,5 @@
+{
+  "name": "RenderFlow",
+  "description": "A modern, dark-themed 3D render time estimator and scene manager for artists.",
+  "requestFramePermissions": []
+}
